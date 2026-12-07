@@ -1,0 +1,1 @@
+[![salad-image](https://github.com/cemalgnlts/salad-comfy-api/actions/workflows/salad-image.yml/badge.svg?branch=main)](https://github.com/cemalgnlts/salad-comfy-api/actions/workflows/salad-image.yml)

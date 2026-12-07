@@ -22,4 +22,4 @@ RUN tar -C /usr/local/bin -xzf /tmp/worker.tar.gz salad-http-job-queue-worker &&
 
 ENV HF_HUB_ENABLE_HF_TRANSFER=1
 COPY main.py salad_app.py /app/
-CMD ["python", "/app/salad_app.py", "serve"]
+CMD ["python", "/app/salad_app.py"]

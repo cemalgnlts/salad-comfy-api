@@ -10,7 +10,7 @@ import urllib.request
 
 PORT = 8000
 # A node that downloads the models slower than this is given back: the instance is billed while it downloads.
-MIN_MBPS = 300
+MIN_MBPS = 250
 
 UNET = "minimax_h3_image_pruned_int8_convrot.safetensors"
 TEXT_ENCODER = "qwen3vl_32b_minimax_h3_int8_convrot.safetensors"

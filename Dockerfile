@@ -28,7 +28,7 @@ ADD --checksum=sha256:074a329cf6462e77fc7b72100f59d8a690831456d9420186a834a8f306
 RUN tar -C /usr/local/bin -xzf /tmp/worker.tar.gz salad-http-job-queue-worker && rm /tmp/worker.tar.gz
 
 ENV HF_HUB_ENABLE_HF_TRANSFER=1
-COPY common/main.py salad/salad_app.py /app/
+COPY main.py salad_app.py /app/
 
 # Fails the build, not a billed node, when the wrapper cannot import or torch is no longer the CUDA 13 build.
 RUN cd /app && python -c "import main, salad_app, uvicorn, hf_transfer, huggingface_hub, torch; \
